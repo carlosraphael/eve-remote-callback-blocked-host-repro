@@ -1,0 +1,26 @@
+{
+  "name": "eve-remote-callback-blocked-host-repro",
+  "version": "0.0.0",
+  "type": "module",
+  "imports": {
+    "#*": "./agent/*",
+    "#evals/*": "./evals/*"
+  },
+  "scripts": {
+    "build": "cd agents/child && eve build && cd ../parent && CHILD_URL=http://127.0.0.1:3521 eve build",
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "ai": "7.0.185",
+    "eve": "1.6.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": "26.x"
+  },
+  "private": true
+}
